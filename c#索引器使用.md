@@ -165,7 +165,7 @@
     }
     
     static void Main(string[] args)
-   {
+    {
        //多参数索引器和索引器重载          
        FindScore fScore = new FindScore();
        fScore["张三", 1] = 98;
